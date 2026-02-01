@@ -8,12 +8,6 @@ Welcome to the RimMetrics wiki. This guide covers how to extend the mod, registe
 - **Subscribing to Stat Events** – Listen to stat updates and react to changes.
 - **Creating a ModCompat Class** – Add optional integrations for other mods.
 
-## Quick Links
-
-- `Registering-Stats.md`
-- `Subscribing-To-Events.md`
-- `Creating-ModCompat.md`
-
 ## Using RimMetrics in Another Mod
 
 If you want to integrate with RimMetrics:
