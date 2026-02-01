@@ -108,3 +108,4 @@ If this compiles and logs correctly in-game, the dependency is set up properly. 
 - **[Calculated Stat Providers](Calculated-Stat-Providers)** — Writing and registering derived/computed stats via the provider pattern.
 - **[Icon Selectors](Icon-Selectors)** — Controlling the icon displayed next to each stat in the UI.
 - **[Value Transformers](Value-Transformers)** — Customising how raw stat values are formatted for display.
+- **[Mod Compatibility](Mod-Compatibility)** — Writing compat modules: the ModCompat base class, patch guards, conditional localization, and worked examples (Infusion2, Weapon Mastery).
