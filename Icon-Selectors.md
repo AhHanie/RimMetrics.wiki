@@ -161,4 +161,4 @@ That is all that is required. The resolver will instantiate your selector the fi
 
 ## Fallback Behaviour
 
-If a selector returns `false` (no icon resolved), the stat row is rendered without an icon. There is no secondary fallback — each stat gets exactly one selector, and if that selector cannot produce an icon for a given key, the icon slot is empty.
+If a selector returns `false` (no icon resolved), the stat row is rendered without an icon. There is no secondary fallback, each stat gets exactly one selector, and if that selector cannot produce an icon for a given key, the icon slot is empty.
