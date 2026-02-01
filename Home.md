@@ -18,9 +18,19 @@ Welcome to the RimMetrics wiki. This guide covers how to extend the mod, registe
 
 If you want to integrate with RimMetrics:
 
-1) Add `RimMetrics` as a mod dependency in your RimWorld mod list so it loads before your mod.
-2) Reference `RimMetrics.dll` in your project so you can call the public APIs (`StatRegistry`, `StatUpdateEvents`, etc.).
-3) Guard any integration code with `ModsConfig.IsActive(\"sk.rimmetrics\")` so your mod still loads if RimMetrics isn’t present.
+1. Add `sk.rimmetrics` as a dependency in your `About.xml` so it loads before your mod. Example:
+
+```xml
+<modDependencies>
+    <li>
+        <packageId>sk.rimmetrics</packageId>
+        <displayName>RimMetrics</displayName>
+    </li>
+</modDependencies>
+```
+
+2. Reference `RimMetrics.dll` in your project so you can call the public APIs (`StatRegistry`, `StatUpdateEvents`, etc.).
+3. Guard any integration code with `ModsConfig.IsActive(\"sk.rimmetrics\")` so your mod still loads if RimMetrics isn’t present.
 
 Minimal example:
 
@@ -31,5 +41,3 @@ if (ModsConfig.IsActive(\"sk.rimmetrics\"))
     StatUpdateEvents.StatUpdated += evt => { /* react */ };
 }
 ```
-
-If you want more pages added, just say the word.
