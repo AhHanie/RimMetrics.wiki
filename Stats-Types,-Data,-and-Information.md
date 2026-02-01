@@ -1,4 +1,4 @@
-#This page covers every data type, enumeration, and storage mechanism that makes up a stat in RimMetrics.
+This page covers every data type, enumeration, and storage mechanism that makes up a stat in RimMetrics.
 
 ---
 
