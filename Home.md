@@ -14,12 +14,6 @@ Welcome to the RimMetrics wiki. This guide covers how to extend the mod, registe
 - `Subscribing-To-Events.md`
 - `Creating-ModCompat.md`
 
-## Notes
-
-- Most compat content should live under `source/Compat/<ModName>/`.
-- Keep compat translations in their own load folder and wire them via `LoadFolders.xml`.
-- Some settings require a game restart to take effect.
-
 ## Using RimMetrics in Another Mod
 
 If you want to integrate with RimMetrics:
