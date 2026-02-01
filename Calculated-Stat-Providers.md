@@ -1,5 +1,3 @@
-# Calculated Stat Providers
-
 A Calculated Stat Provider computes a stat's value on-demand rather than storing it. This is the mechanism behind derived stats like shot accuracy averages and trade profit.
 
 ---
