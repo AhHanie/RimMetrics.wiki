@@ -1,5 +1,3 @@
-# Icon Selectors
-
 Icon selectors control which icon is shown for a stat row in the UI. They are used by RimMetrics when rendering stat lists and grouped stats.
 
 ## Where They Are Used
