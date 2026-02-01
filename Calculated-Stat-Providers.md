@@ -1,5 +1,3 @@
-# Calculated Stat Providers
-
 Calculated stat providers compute derived stats rather than reading stored totals. They let you create stats based on existing data.
 
 ## Where They Are Used
