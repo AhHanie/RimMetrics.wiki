@@ -102,7 +102,7 @@ If this compiles and logs correctly in-game, the dependency is set up properly. 
 
 ## Wiki Pages
 
-- **[Stats — Types, Data, and Information](Stats:-Types,-Data,-and-Information)** — Core data model: `StatType`, `StatSource`, `StatKey`, `StatRecord`, categories, and the full stat ID catalogue.
+- **[Stats — Types, Data, and Information](Stats-Types,-Data,-and-Information)** — Core data model: `StatType`, `StatSource`, `StatKey`, `StatRecord`, categories, and the full stat ID catalogue.
 - **[Registering Stats](Registering-Stats)** — How to call `StatRegistry.Register()` and what each parameter controls.
 - **[Subscribing to Events](Subscribing-to-Events)** — The `StatUpdateEvents` system and how to react to stat changes in real time.
 - **[Calculated Stat Providers](Calculated-Stat-Providers)** — Writing and registering derived/computed stats via the provider pattern.
