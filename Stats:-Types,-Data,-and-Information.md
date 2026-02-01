@@ -23,7 +23,7 @@ Defined in `StatRegistry.cs`. Describes *where* the value for a stat originates.
 |---|---|---|
 | `Manual` | The mod or a patch explicitly increments/sets the value via `Comp_PawnStats` or `GameComponent_GameStats`. | Dictionary on the component |
 | `RecordDef` | The value is read directly from RimWorld's built-in `Pawn.records` system, identified by a `RecordDefName` string. No manual increment is needed at runtime. | `pawn.records` (vanilla) |
-| `CalculatedStat` | The value is computed on-demand each time it is read, by a `CalculatedStatProvider` subclass. | Not stored — computed live |
+| `CalculatedStat` | The value is computed on-demand each time it is read, by a `CalculatedStatProvider` subclass. | Not stored, computed live |
 
 ---
 
