@@ -1,10 +1,6 @@
 # RimMetrics
 
-RimMetrics is a lightweight telemetry and statistics framework for RimWorld. It collects detailed metrics on pawns and game events — combat, crafting, social interactions, time spent on jobs, and much more — and presents them in a dedicated in-game tab. The framework is also designed to be consumed by other mods as a dependency.
-
-**Package ID:** `sk.rimmetrics`
-**Supported Versions:** RimWorld 1.6
-**Required Dependency:** [Harmony](https://github.com/pardeike/HarmonyRimWorld) (`brrainz.harmony`)
+RimMetrics is a lightweight telemetry and statistics framework for RimWorld. It collects detailed metrics on pawns and game events, combat, crafting, social interactions, time spent on jobs, and much more, and presents them in a dedicated in-game tab. The framework is also designed to be consumed by other mods as a dependency.
 
 ---
 
