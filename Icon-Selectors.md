@@ -1,3 +1,5 @@
+# Icon Selectors
+
 Icon selectors control which icon is shown for a stat row in the UI. They are used by RimMetrics when rendering stat lists and grouped stats.
 
 ## Where They Are Used
@@ -23,7 +25,7 @@ StatRegistry.Register(
 Create a class that inherits `StatIconSelector` and implement `TryGetIcon`.
 
 ```csharp
-public sealed class MyIconSelector : StatIconSelector
+public class MyIconSelector : StatIconSelector
 {
     public override bool TryGetIcon(StatMeta meta, string key, out StatIconData iconData)
     {
@@ -38,7 +40,83 @@ public sealed class MyIconSelector : StatIconSelector
 - Direct `Texture2D`
 - Def icons (`UseDefIcon`, `Def`, `StuffDef`)
 
-## Tips
+## Example: Def-Based Icon (Keyed Stat)
 
-- For keyed stats, use the key to select different icons per entry.
-- Keep icon resolution fast; selectors are called frequently when rendering lists.
+Use the key to resolve a RimWorld `Def` and show its icon.
+
+```csharp
+public class ThingDefIconSelector : StatIconSelector
+{
+    public override bool TryGetIcon(StatMeta meta, string key, out StatIconData iconData)
+    {
+        iconData = null;
+        if (string.IsNullOrWhiteSpace(key))
+        {
+            return false;
+        }
+
+        var def = DefDatabase<ThingDef>.GetNamedSilentFail(key);
+        if (def == null)
+        {
+            return false;
+        }
+
+        iconData = new StatIconData
+        {
+            UseDefIcon = true,
+            Def = def
+        };
+        return true;
+    }
+}
+```
+
+Registration:
+```csharp
+StatRegistry.Register(
+    "PAWN_WEAPONS_EQUIPPED",
+    StatCategory.EQUIPMENT,
+    hasKey: true,
+    iconSelectorType: typeof(ThingDefIconSelector));
+```
+
+## Example: Texture Icon (Non‑Keyed)
+
+```csharp
+public class SimpleTextureSelector : StatIconSelector
+{
+    private static readonly Texture2D Icon = ContentFinder<Texture2D>.Get("UI/MyIcon");
+
+    public override bool TryGetIcon(StatMeta meta, string key, out StatIconData iconData)
+    {
+        iconData = new StatIconData { Icon = Icon };
+        return true;
+    }
+}
+```
+
+## Example: Quality‑Based Keyed Icon
+
+If your keys are quality strings (`Awful`, `Normal`, `Legendary`, etc.), you can map them to quality icons.
+
+```csharp
+public class QualityKeyIconSelector : StatIconSelector
+{
+    public override bool TryGetIcon(StatMeta meta, string key, out StatIconData iconData)
+    {
+        iconData = null;
+        if (!Enum.TryParse(key, out QualityCategory quality))
+        {
+            return false;
+        }
+
+        iconData = new StatIconData
+        {
+            UseDefIcon = true,
+            Def = ThingDefOf.Silver,
+            Quality = quality
+        };
+        return true;
+    }
+}
+```
