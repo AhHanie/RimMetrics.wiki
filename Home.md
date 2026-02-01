@@ -30,14 +30,14 @@ If you want to integrate with RimMetrics:
 ```
 
 2. Reference `RimMetrics.dll` in your project so you can call the public APIs (`StatRegistry`, `StatUpdateEvents`, etc.).
-3. Guard any integration code with `ModsConfig.IsActive(\"sk.rimmetrics\")` so your mod still loads if RimMetrics isn’t present.
+3. Guard any integration code with `ModsConfig.IsActive("sk.rimmetrics")` so your mod still loads if RimMetrics isn’t present.
 
 Minimal example:
 
 ```csharp
-if (ModsConfig.IsActive(\"sk.rimmetrics\"))
+if (ModsConfig.IsActive("sk.rimmetrics"))
 {
-    StatRegistry.Register(\"PAWN_MY_STAT\", StatCategory.MISC_EVENTS);
+    StatRegistry.Register("PAWN_MY_STAT", StatCategory.MISC_EVENTS);
     StatUpdateEvents.StatUpdated += evt => { /* react */ };
 }
 ```
