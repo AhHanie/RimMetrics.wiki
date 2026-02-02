@@ -1,3 +1,5 @@
+# Stats — Types, Data, and Information
+
 This page covers every data type, enumeration, and storage mechanism that makes up a stat in RimMetrics.
 
 ---
@@ -23,7 +25,7 @@ Defined in `StatRegistry.cs`. Describes *where* the value for a stat originates.
 |---|---|---|
 | `Manual` | The mod or a patch explicitly increments/sets the value via `Comp_PawnStats` or `GameComponent_GameStats`. | Dictionary on the component |
 | `RecordDef` | The value is read directly from RimWorld's built-in `Pawn.records` system, identified by a `RecordDefName` string. No manual increment is needed at runtime. | `pawn.records` (vanilla) |
-| `CalculatedStat` | The value is computed on-demand each time it is read, by a `CalculatedStatProvider` subclass. | Not stored, computed live |
+| `CalculatedStat` | The value is computed on-demand each time it is read, by a `CalculatedStatProvider` subclass. | Not stored — computed live |
 
 ---
 
@@ -85,17 +87,12 @@ Defined in `StatsData.cs`. The value object stored for each stat on a pawn or th
 
 | Field | Type | Description |
 |---|---|---|
-| `TypeId` | `string` | The stat identifier. Setting this property automatically populates metadata fields from `StatRegistry`. |
+| `TypeId` | `string` | The stat identifier. Metadata (category/source/order/etc.) is resolved from `StatRegistry` when needed. |
 | `Key` | `string` | Sub-key for keyed stats; empty otherwise. |
-| `Category` | `string` | Populated from registry metadata. |
-| `StatType` | `StatType` | `PAWN` or `GAME`. |
-| `Source` | `StatSource` | `Manual`, `RecordDef`, or `CalculatedStat`. |
-| `RecordDefName` | `string` | The vanilla `RecordDef` name, if applicable. |
-| `DisplayOrder` | `int` | Ordering within the category. |
 | `TotalInt` | `int` | The accumulated integer value. |
 | `TotalFloat` | `float` | The accumulated float value. |
 
-`StatRecord` implements `IExposable`, so all fields are persisted across save/load cycles.
+`StatRecord` implements `IExposable`; only `TypeId`, `Key`, `TotalInt`, and `TotalFloat` are persisted across save/load cycles.
 
 ---
 
