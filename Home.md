@@ -6,8 +6,6 @@ RimMetrics is a lightweight telemetry and statistics framework for RimWorld. It 
 
 ## What It Tracks
 
-RimMetrics registers 190+ stats across 17 categories:
-
 | Category | Examples |
 |---|---|
 | Combat | Kills, shots fired/hit, melee attacks, headshots, friendly fire |
