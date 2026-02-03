@@ -191,7 +191,6 @@ Generated from localization keys in `1.6/*/Languages/English/Keyed/*.xml`.
 | `GAME_WEAPONS_EQUIPPED_TOTAL` | Game weapons equipped (total) | Tracks game weapons equipped (total). |
 | `GAME_WEAPONS_UNEQUIPPED` | Game weapons unequipped | Tracks game weapons unequipped. |
 | `GAME_WEAPONS_UNEQUIPPED_TOTAL` | Game weapons unequipped (total) | Tracks game weapons unequipped (total). |
-| `GAME_UNIQUE_WEAPONS_INSPIRED` | Game unique weapons inspired | Tracks game unique weapons inspired. |
 | `PAWN_ABILITIES_CAST` | Pawn abilities cast | Tracks pawn abilities cast. |
 | `PAWN_ABILITIES_CAST_BY_TYPE` | Pawn abilities cast by type | Tracks pawn abilities cast by type; keyed by type defName. |
 | `PAWN_ANIMALS_SLAUGHTERED` | Pawn animals slaughtered | Tracks pawn animals slaughtered. |
@@ -357,7 +356,6 @@ Generated from localization keys in `1.6/*/Languages/English/Keyed/*.xml`.
 | `PAWN_WEAPONS_EQUIPPED_TOTAL` | Pawn weapons equipped (total) | Tracks pawn weapons equipped (total). |
 | `PAWN_WEAPONS_UNEQUIPPED` | Pawn weapons unequipped | Tracks pawn weapons unequipped. |
 | `PAWN_WEAPONS_UNEQUIPPED_TOTAL` | Pawn weapons unequipped (total) | Tracks pawn weapons unequipped (total). |
-| `PAWN_UNIQUE_WEAPONS_INSPIRED` | Pawn unique weapons inspired | Tracks pawn unique weapons inspired. |
 
 ## Infusion2
 
@@ -388,3 +386,10 @@ Generated from localization keys in `1.6/*/Languages/English/Keyed/*.xml`.
 | `PAWN_TOTAL_WEAPONS_RENAMED` | Pawn weapons renamed (total) | Tracks pawn weapons renamed (total). |
 | `PAWN_WEAPON_BOND_MASTERIES_TOTAL` | Pawn weapon bond masteries (total) | Tracks pawn weapon bond masteries (total). |
 | `PAWN_WEAPON_CLASS_MASTERIES_TOTAL` | Pawn weapon class masteries (total) | Tracks pawn weapon class masteries (total). |
+
+## InspiredUnique
+
+| Stat ID | Display Name | Description |
+|---|---|---|
+| `GAME_UNIQUE_WEAPONS_INSPIRED` | Game unique weapons inspired | Tracks game unique weapons inspired. |
+| `PAWN_UNIQUE_WEAPONS_INSPIRED` | Pawn unique weapons inspired | Tracks pawn unique weapons inspired. |
