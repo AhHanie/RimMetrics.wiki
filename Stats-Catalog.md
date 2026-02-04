@@ -101,6 +101,8 @@ Generated from localization keys in `1.6/*/Languages/English/Keyed/*.xml`.
 | `GAME_NEAR_DEATH_EVENTS` | Game near-death events (bleeding) | Tracks game near-death events (bleeding). |
 | `GAME_NEGOTIATED_TRADES` | Game negotiated trades | Tracks game negotiated trades. |
 | `GAME_NUTRITION_EATEN` | Game nutrition eaten | Tracks game nutrition eaten. |
+| `GAME_NUTRITION_EATEN_BY_TYPE` | Game nutrition eaten by type | Tracks game nutrition eaten by type; keyed by thing defName. |
+| `GAME_FOOD_EATEN_COUNT_BY_TYPE` | Game food eaten (count) by type | Tracks game food eaten (count) by type; keyed by thing defName. |
 | `GAME_NUTRITION_PRODUCED` | Game nutrition produced | Tracks game nutrition produced. |
 | `GAME_OPERATIONS_PERFORMED` | Game operations performed | Tracks game operations performed. |
 | `GAME_OPERATIONS_RECEIVED` | Game operations received | Tracks game operations received. |
@@ -277,6 +279,8 @@ Generated from localization keys in `1.6/*/Languages/English/Keyed/*.xml`.
 | `PAWN_NEAR_DEATH_EVENTS` | Pawn near-death events (bleeding) | Tracks pawn near-death events (bleeding). |
 | `PAWN_NEGOTIATED_TRADES` | Pawn negotiated trades | Tracks pawn negotiated trades. |
 | `PAWN_NUTRITION_EATEN` | Pawn nutrition eaten | Tracks pawn nutrition eaten. |
+| `PAWN_NUTRITION_EATEN_BY_TYPE` | Pawn nutrition eaten by type | Tracks pawn nutrition eaten by type; keyed by thing defName. |
+| `PAWN_FOOD_EATEN_COUNT_BY_TYPE` | Pawn food eaten (count) by type | Tracks pawn food eaten (count) by type; keyed by thing defName. |
 | `PAWN_NUTRITION_PRODUCED` | Pawn nutrition produced | Tracks pawn nutrition produced. |
 | `PAWN_OPERATIONS_PERFORMED` | Pawn operations performed | Tracks pawn operations performed. |
 | `PAWN_OPERATIONS_RECEIVED` | Pawn operations received | Tracks pawn operations received. |
